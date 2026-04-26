@@ -5,5 +5,5 @@ Sou técnico em informática com experiência em redes de computadores, atuando 
 Tenho interesse em tecnologia, automação e soluções que otimizem processos, buscando sempre aprimorar meus conhecimentos e habilidades na área.
 
 ## Contato
-- Email: patriick.avelino@email.com
+- Email: patravel009@email.com
 - LinkedIn: www.linkedin.com/in/patrick-avelino
